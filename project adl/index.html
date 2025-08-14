@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Special Girl</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fff9f9;
+            color: #555;
+        }
+        
+        .hero-image {
+            height: 50vh;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .hero-image img {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(255,255,255,0) 60%, rgba(255,255,255,0.9) 100%);
+        }
+        
+        .message-container {
+            background-color: white;
+            border-radius: 1rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            padding: 2.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+            transform: translateY(-50px);
+            position: relative;
+            z-index: 10;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: #d14d7a;
+        }
+        
+        .date {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            color: #d14d7a;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .heart {
+            color: #ff6b6b;
+            font-size: 1.5rem;
+            margin: 0 0.5rem;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .music-controls {
+            margin-top: 2rem;
+            text-align: center;
+            background-color: #fef1f1;
+            padding: 1rem;
+            border-radius: 50px;
+            max-width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .music-btn {
+            background-color: #d14d7a;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 1.5rem;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+        
+        .music-btn:hover {
+            background-color: #b63b66;
+            transform: translateY(-2px);
+        }
+        
+        .music-btn .icon {
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-image">
+        <img src="kesa.jpg" alt="Romantic birthday setting with flowers, candles and balloons in soft pastel colors, elegant table setup with champagne glasses and cake" />
+        <div class="overlay"></div>
+    </div>
+    
+    <div class="message-container">
+        <div class="date">Happy Birthday <span class="heart">❤️</span> <span class="current-year"></span></div>
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-6">Keysalwa Jennie Armelia</h1>
+        
+        <div class="space-y-4 text-lg leading-relaxed">
+            <p>Happy birthday kesaaa, wish all you the best. Hari ini bukan hari biasa, hari ini adalah hari dimana seseorang yang luar biasa lahir kedunia. Tepat pada 15 agustus ini kamu telah bertambah satu tahunn (tuaa wkwkwk), semoga dengan bertambahnya usiamuu, semakin sempurna juga imanmu, rajin ibadahnya,dan selalu diberi kesehatan.</p>
+            
+            <p>Sekarang kamu semakin dewasa yang dimana kamu pasti tau yang terbaik maupun yangg gakk baikk buatt kamuuu, jangan pernah capee buat perbaiki diri untuk menjadi yang lebih baik lagi. semangat terus buat kejarr semua keinginan kamuu, kamuu pastii bisaa meraihh mimpii muu, jangan pernah takut gagall yaaa? akuu yakinn kamuu pastii bisaa.</p>
+            
+            <p class="font-medium italic text-center py-4 border-t border-b border-gray-200 my-4">jadilahh anakk yangg baikk yaaa terutama buat keluargaa dann temenn temenn kamuuu. maaff bgtt kalo duluu bikinn kamuuu enggaa nyamannn samaa akuu. semogaa kamuu dikelilingii orangg orangg tuluss yangg sayangg samaa kamuuu.</p>
+            
+            <p>sekalii lagii happyyy birthdayyy yaaa doaaa terbaikkk untukmuuu, maafff gaaa bisaaa ngerayainnnn secaraaa langsunggg dihadapanmuuu tapiii segenappp hatiii iniii mengungkapkannn selamattt bertambahhh usiaaa dannn semogaaa halll-halll baikkk selaluuu beriringannn denganmuu🤍</p>
+
+            <p>I hope this day will bring you lots of happiness and fun. i'm so lucky too meettt youu, I never fake my complinmentt. so if i say you're so pretty, youu aree!!.</p>
+
+            <p>-Hapiesss</p>
+            <p class="text-right text-xl mt-8"><span class="heart">❤️</span></p>
+        </div>
+        
+        <div class="music-controls mt-10">
+            <h3 class="mb-4 text-lg">Our Song</h3>
+            <button id="playBtn" class="music-btn">
+                <span class="icon">▶</span> 
+                <span>Play Can't Help Falling in Love</span>
+            </button>
+            <audio id="birthdaySong" loop>
+                <source src="Can t Help Falling in Love.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+    
+    <script>
+        // Set current year
+        document.querySelector('.current-year').textContent = new Date().getFullYear();
+        
+        // Music controls
+        const song = document.getElementById('birthdaySong');
+        const playBtn = document.getElementById('playBtn');
+        let isPlaying = false;
+        
+        playBtn.addEventListener('click', () => {
+            if (isPlaying) {
+                song.pause();
+                playBtn.innerHTML = '<span class="icon">▶</span> <span>Play Cant Help Falling in Love</span>';
+            } else {
+                song.play();
+                playBtn.innerHTML = '<span class="icon">❚❚</span> <span>Pause Music</span>';
+            }
+            isPlaying = !isPlaying;
+        });
+        
+        // Confetti effect
+        function createConfetti() {
+            const colors = ['#f5a3b7', '#ffd3b6', '#dcedc1', '#a8e6cf', '#d4a5a5'];
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.style.position = 'fixed';
+                    confetti.style.width = '10px';
+                    confetti.style.height = '10px';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.borderRadius = '50%';
+                    confetti.style.left = Math.random() * window.innerWidth + 'px';
+                    confetti.style.top = '-10px';
+                    confetti.style.opacity = Math.random();
+                    confetti.style.transform = 'rotate(' + Math.random() * 360 + 'deg)';
+                    document.body.appendChild(confetti);
+                    
+                    const duration = Math.random() * 3 + 2;
+                    confetti.style.transition = `top ${duration}s linear, transform ${duration}s linear`;
+                    
+                    setTimeout(() => {
+                        confetti.style.top = window.innerHeight + 'px';
+                        confetti.style.transform = 'rotate(' + Math.random() * 360 + 'deg)';
+                    }, 10);
+                    
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, duration * 1000);
+                }, Math.random() * 3000);
+            }
+        }
+        
+        // Start some confetti when clicked anywhere
+        document.addEventListener('click', createConfetti);
+        
+        // Initial animation when page loads
+        setTimeout(createConfetti, 500);
+    </script>
+</body>
+</html>
+
